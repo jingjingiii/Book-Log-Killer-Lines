@@ -57,3 +57,5 @@ def run_reading_log() -> None:
 
 if __name__ == "__main__":
     run_reading_log()
+
+# 독서 기록 커밋 추가: 읽은 문장을 내 무기로 남긴다
